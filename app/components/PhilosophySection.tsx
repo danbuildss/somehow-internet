@@ -7,7 +7,7 @@ const ODDPAGE = {
   substack: "https://readoddpage.substack.com/",
   instagram: "https://www.instagram.com/readoddpage/",
   tiktok: "https://www.tiktok.com/@readoddpage_",
-  desks: ["Technology", "Business", "AI", "Internet Culture", "Magic Internet Money"],
+  desks: ["Technology", "Startups", "AI", "Business", "Internet Culture", "Magic Internet Money"],
 };
 
 export default function PhilosophySection() {
@@ -17,7 +17,7 @@ export default function PhilosophySection() {
         className="eyebrow reveal"
         style={{ "--reveal-delay": "0s" } as React.CSSProperties}
       >
-        02 / Media
+        04 / Media
       </p>
       <div
         className="reveal"
@@ -30,8 +30,8 @@ export default function PhilosophySection() {
         <p className="op-tagline">Interesting things happen on the internet.</p>
         <p className="media-desc">
           Oddpage is an independent editorial publication by Somehow Internet,
-          covering technology, business, AI, internet culture, and magic internet
-          money.
+          covering technology, startups, AI, business, internet culture and magic
+          internet money.
         </p>
         <p className="media-meta">{ODDPAGE.desks.join(" · ")}</p>
         <div className="cta-btns">

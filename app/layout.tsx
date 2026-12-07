@@ -7,24 +7,29 @@ const geist = Geist({
   subsets: ["latin"],
 });
 
+const DESCRIPTION =
+  "An independent internet company building software, developing relationships and exploring what's next for the internet. Products, experiments, business, media and offline, from Nigeria.";
+
 export const metadata: Metadata = {
-  title: "Somehow Internet",
-  description:
-    "An independent internet company creating products, businesses, media and experiments from Nigeria.",
+  title: {
+    default: "Somehow Internet — We build things for the internet. Somehow.",
+    template: "%s",
+  },
+  description: DESCRIPTION,
   metadataBase: new URL("https://somehowinternet.app"),
+  alternates: { canonical: "/" },
   openGraph: {
     title: "Somehow Internet",
-    description:
-      "An independent internet company creating products, businesses, media and experiments from Nigeria.",
+    description: DESCRIPTION,
     type: "website",
     siteName: "Somehow Internet",
+    url: "https://somehowinternet.app",
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Somehow Internet",
-    description:
-      "An independent internet company creating products, businesses, media and experiments from Nigeria.",
-    creator: "@somehowinternet",
+    description: DESCRIPTION,
+    site: "@somehowinternet",
   },
 };
 

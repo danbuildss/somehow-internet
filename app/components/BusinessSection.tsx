@@ -33,17 +33,21 @@ export default function BusinessSection() {
         style={{ "--reveal-delay": "0.08s" } as React.CSSProperties}
       >
         <h2 className="biz-heading" id="business-h">
-          Partnerships that lead somewhere.
+          Growth is a relationship business.
         </h2>
         <p className="biz-body">
-          We help early-stage internet companies find and start the right
-          partnerships.
+          We help technology companies identify strategic opportunities, develop
+          partnerships and build distribution.
         </p>
-        <p className="biz-sub biz-offer-name">PARTNERSHIP SPRINT</p>
+        <p className="media-meta biz-capabilities">
+          Business development · Strategic partnerships · Ecosystem growth ·
+          Commercial intelligence · Distribution strategy
+        </p>
+        <p className="biz-sub biz-offer-name">PARTNERSHIP DEVELOPMENT</p>
         <p className="biz-sub">
-          In 30 days, we research your market, identify the companies you should
-          know, develop the partnership angles, find the right people and help
-          start the conversations.
+          Our first offer. We research your market, identify the companies you
+          should know, develop the partnership angles, find the right people and
+          help start the conversations.
         </p>
         <p className="biz-sub biz-steps">
           Research → Map → Prioritize → Angle → Connect → Track
@@ -52,7 +56,7 @@ export default function BusinessSection() {
         {status === "success" ? (
           <p className="biz-success">Got it. We&apos;ll be in touch.</p>
         ) : (
-          <form className="biz-form" onSubmit={handleSubmit} noValidate>
+          <form className="biz-form" id="work-with-us" onSubmit={handleSubmit} noValidate>
             <input type="hidden" name="_subject" value="New enquiry — Somehow Internet" />
 
             <div className="biz-field">
@@ -119,7 +123,7 @@ export default function BusinessSection() {
               className="btn btn-solid biz-submit"
               disabled={status === "loading"}
             >
-              {status === "loading" ? "Sending…" : "Start a conversation →"}
+              {status === "loading" ? "Sending…" : "Work with us →"}
             </button>
             {status === "error" && (
               <p className="biz-error">

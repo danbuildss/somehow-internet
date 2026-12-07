@@ -19,8 +19,8 @@ export default function Hero() {
 
       <p className="hero-sub">We build things for the internet. Somehow.</p>
       <p className="hero-desc">
-        An independent internet company creating products, businesses, media
-        and experiments from Nigeria.
+        An independent internet company building software, developing
+        relationships and exploring what&rsquo;s next for the internet.
       </p>
 
       <div className="hero-btns" role="group" aria-label="Hero actions">

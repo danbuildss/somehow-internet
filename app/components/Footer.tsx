@@ -4,7 +4,7 @@ export default function Footer() {
   return (
     <footer aria-label="Site footer">
       <span className="footer-copy">
-        Somehow Internet © 2026 / Built by Dan Ewurum
+        © 2026 Somehow Internet. Built from Nigeria, for the internet.
       </span>
       <nav className="footer-right" aria-label="Footer links">
         <a

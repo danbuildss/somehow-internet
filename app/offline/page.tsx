@@ -4,9 +4,10 @@ import Footer from "../components/Footer";
 import PageEffects from "../components/PageEffects";
 
 export const metadata: Metadata = {
-  title: "OFFLINE / 001 — Somehow Internet",
+  title: "OFFLINE — Somehow Internet",
   description:
-    "A small gathering for people building things. Port Harcourt, Nigeria. November 2026.",
+    "Curated real-life gatherings for people building interesting things on the internet. By Somehow Internet.",
+  alternates: { canonical: "/offline" },
 };
 
 export default function OfflinePage() {
@@ -17,13 +18,8 @@ export default function OfflinePage() {
       <main>
         <section className="offline-page-hero">
           <p className="offline-page-presents">Somehow presents</p>
-          <h1 className="offline-page-title">OFFLINE / 001</h1>
-          <p className="offline-page-tagline">Internet people, offline.</p>
-          <div className="offline-page-meta">
-            <span>Port Harcourt, Nigeria</span>
-            <span className="offline-page-dot" aria-hidden="true">·</span>
-            <span>November 2026 · 4–7 PM</span>
-          </div>
+          <h1 className="offline-page-title">OFFLINE</h1>
+          <p className="offline-page-tagline">The internet, in real life.</p>
         </section>
 
         <section className="offline-page-section">
@@ -50,7 +46,7 @@ export default function OfflinePage() {
             If you&rsquo;re shipping, you&rsquo;re in. Your GitHub is your entry.
           </p>
           <p className="offline-page-body">
-            Details coming soon.{" "}
+            We&rsquo;re still putting the first one together.{" "}
             <a
               href="https://t.me/somehowinternet"
               className="offline-page-link"
@@ -61,7 +57,6 @@ export default function OfflinePage() {
             </a>{" "}
             to hear first.
           </p>
-          <p className="offline-page-status">Coming November 2026</p>
         </section>
 
         <div className="offline-page-rule" role="separator" />
