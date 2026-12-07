@@ -21,18 +21,24 @@ export default function FinalCTA() {
         style={{ "--reveal-delay": "0.2s" } as React.CSSProperties}
         role="group"
       >
+        <a href="#business" className="btn btn-solid">
+          Work with us →
+        </a>
+        <a
+          href="mailto:hello.danbuildss@gmail.com?subject=Product%20question"
+          className="btn btn-outline"
+        >
+          <EmailIcon size={14} />
+          Product questions
+        </a>
         <a
           href="https://t.me/danbuildsss"
-          className="btn btn-solid"
+          className="btn btn-outline"
           target="_blank"
           rel="noopener noreferrer"
         >
           <TelegramIcon size={14} />
           Reach out on Telegram
-        </a>
-        <a href="mailto:hello.danbuildss@gmail.com" className="btn btn-outline">
-          <EmailIcon size={14} />
-          Get in touch
         </a>
       </div>
     </section>

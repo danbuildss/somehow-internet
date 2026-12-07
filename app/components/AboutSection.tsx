@@ -5,7 +5,7 @@ export default function AboutSection() {
         className="eyebrow reveal"
         style={{ "--reveal-delay": "0s" } as React.CSSProperties}
       >
-        05 / About
+        06 / About
       </p>
       <div
         className="about-grid reveal"
@@ -17,8 +17,10 @@ export default function AboutSection() {
             around ideas we believe should exist.
           </p>
           <p>
-            We build software, work with ambitious internet companies, publish
-            Oddpage, and occasionally bring internet people into the same room.
+            We work across software products, business and partnerships, media
+            and community: building our own products, helping technology
+            companies grow, publishing Oddpage, and bringing internet people
+            into the same room.
           </p>
           <p className="strong">Based in Nigeria. Built for the internet.</p>
         </div>
@@ -27,7 +29,7 @@ export default function AboutSection() {
           <p className="aside-item">Products</p>
           <p className="aside-item">Business</p>
           <p className="aside-item">Media</p>
-          <p className="aside-item">Offline</p>
+          <p className="aside-item">Community</p>
         </div>
       </div>
     </section>

@@ -7,7 +7,7 @@ export default function OfflineSection() {
         className="eyebrow reveal"
         style={{ "--reveal-delay": "0s" } as React.CSSProperties}
       >
-        04 / Offline
+        05 / Offline
       </p>
       <div
         className="reveal"
@@ -16,30 +16,18 @@ export default function OfflineSection() {
         <h2 className="offline-heading" id="offline-h">
           OFFLINE
         </h2>
-        <p className="offline-tagline">Internet people, offline.</p>
+        <p className="offline-tagline">The internet, in real life.</p>
         <p className="offline-desc">
-          A small gathering for people building things to meet, share what
-          they&rsquo;re working on and have real conversations.
+          Curated gatherings for people building interesting things on the
+          internet.
         </p>
-        <p className="offline-desc">
-          No panels. No pitches. No tickets.
-        </p>
-
-        <div className="offline-event">
-          <p className="offline-event-name">OFFLINE / 001</p>
-          <p className="offline-event-detail">Port Harcourt, Nigeria</p>
-          <p className="offline-event-detail">November 2026 &middot; 4–7 PM</p>
-          <div className="offline-badges">
-            <span className="offline-badge">GitHub = Entry</span>
-            <span className="offline-badge">Coming November</span>
-          </div>
-        </div>
+        <p className="offline-desc">No panels. No pitches. No tickets.</p>
 
         <p className="offline-access">
           If you&rsquo;re shipping, you&rsquo;re in. Your GitHub is your entry.
         </p>
         <p className="offline-desc offline-note">
-          Details soon.{" "}
+          We&rsquo;re still putting the first one together.{" "}
           <a
             href="https://t.me/somehowinternet"
             className="offline-inline-link"
@@ -51,10 +39,7 @@ export default function OfflineSection() {
           to hear first.
         </p>
 
-        <a
-          href="/offline"
-          className="btn btn-outline"
-        >
+        <a href="/offline" className="btn btn-outline">
           Learn about OFFLINE →
         </a>
 
