@@ -40,7 +40,7 @@ export default function OfflinePage() {
       <main>
         <section className="offline-page-hero" aria-labelledby="offline-title">
           <p className="offline-page-presents">Somehow Internet presents</p>
-          <h1 className="offline-page-title" id="offline-title">OFFLINE.</h1>
+          <h1 className="offline-page-title offline-wordmark" id="offline-title">OFFLINE.</h1>
           <p className="offline-page-tagline">The internet, in real life.</p>
           <p className="offline-page-emphasis">
             Good people. Interesting ideas. Meaningful connections.

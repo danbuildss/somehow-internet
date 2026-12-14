@@ -13,7 +13,7 @@ export default function OfflineSection() {
         className="reveal"
         style={{ "--reveal-delay": "0.08s" } as React.CSSProperties}
       >
-        <h2 className="offline-heading" id="offline-h">
+        <h2 className="offline-heading offline-wordmark" id="offline-h">
           OFFLINE
         </h2>
         <p className="offline-tagline">The internet, in real life.</p>
