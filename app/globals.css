@@ -784,6 +784,72 @@ a.p-name:hover span { text-decoration: underline; text-underline-offset: 0.12em;
   letter-spacing: -0.01em;
 }
 
+.offline-pillars {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px 40px;
+  margin-top: 8px;
+}
+
+.offline-pillar h3 {
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.offline-pillar p {
+  font-size: 15px;
+  color: var(--text-2);
+  line-height: 1.6;
+  letter-spacing: -0.01em;
+}
+
+.offline-planned {
+  margin-top: 28px;
+  font-size: 13px;
+  color: var(--text-3);
+}
+
+.offline-who {
+  font-size: clamp(20px, 2.6vw, 28px);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.35;
+  color: var(--text);
+}
+
+.offline-form-note {
+  font-size: 13px;
+  color: var(--text-3);
+  line-height: 1.6;
+  max-width: 480px;
+}
+
+.biz-optional {
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--text-3);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 640px) {
+  .offline-pillars { grid-template-columns: 1fr; gap: 24px; }
+}
+
 .offline-page-link,
 .offline-inline-link {
   color: var(--text-2);
